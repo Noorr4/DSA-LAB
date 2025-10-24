@@ -3,7 +3,7 @@ using namespace std;
 struct Node{
 	Node*next;
 	int data;
-};
+}; //this is structure
 //inserting at the begnning
 void InsertBefore(Node*&head,int value)
 {
@@ -150,3 +150,4 @@ int main()
 		}
 	}
 }
+
